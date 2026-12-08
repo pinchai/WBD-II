@@ -1,4 +1,4 @@
-# PHP & MySQL – 20 Hours Lesson Plan
+# PHP & MySQL
 
 **Course:** PHP Web Development with MySQL Database  
 **Total Duration:** 20 Hours  
@@ -177,19 +177,4 @@ By the end of this course, students will be able to:
 7. Form Validation
 8. Session-based Login
 
-## 6. Teaching Recommendations
-
-For a 20-hour course, use the following teaching structure for each 2-hour session:
-
-| Activity | Time |
-|---|---:|
-| Review previous lesson | 10 minutes |
-| Explain new concepts | 30 minutes |
-| Live coding demonstration | 40 minutes |
-| Student practical exercises | 30 minutes |
-| Review and Q&A | 10 minutes |
-| **Total** | **120 minutes** |
-
-**Important:** This is an intensive 20-hour course. Students should already understand basic HTML and CSS. Assign additional homework after each session, especially for PHP OOP, form validation, and MySQL CRUD.
-
-For database security, teach students to use prepared statements for all user-input SQL queries, not just INSERT operations.
+**This is an intensive 20-hour course. Students should already understand basic HTML and CSS** 
