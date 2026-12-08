@@ -2,12 +2,6 @@
 
 ## PHP Introduction, Installation, Syntax, Comments, Variables, Output and Data Types
 
-**Course:** PHP Web Development with MySQL Database\
-**Session:** 1 of 10\
-**Duration:** 2 Hours\
-**Level:** Beginner\
-**Teaching approach:** 30% theory + 70% practical
-
 ------------------------------------------------------------------------
 
 ## 1. Lesson Overview
