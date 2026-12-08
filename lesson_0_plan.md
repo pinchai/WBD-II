@@ -2,9 +2,7 @@
 
 **Course:** PHP Web Development with MySQL Database  
 **Total Duration:** 20 Hours  
-**Recommended Schedule:** 10 Sessions × 2 Hours  
-**Level:** Beginner to Intermediate  
-**Teaching Method:** Theory (30%) + Practical (70%)
+**Level:** Beginner  
 
 ## 1. Course Objectives
 
