@@ -666,40 +666,6 @@ Answer these questions after completing the lesson.
 
 ------------------------------------------------------------------------
 
-# 9. Suggested 2-Hour Teaching Plan
-
-  ------------------------------------------------------------------------
-  Time                  Teaching activity                         Duration
-  --------------------- --------------------- ----------------------------
-  00:00--00:10          Introduce PHP and                           10 min
-                        lesson objectives     
-
-  00:10--00:25          Explain client-side                         15 min
-                        and server-side       
-                        processing            
-
-  00:25--00:40          PHP installation and                        15 min
-                        environment setup     
-
-  00:40--00:55          PHP syntax and                              15 min
-                        comments              
-
-  00:55--01:15          Variables, echo and                         20 min
-                        print                 
-
-  01:15--01:30          PHP data types                              15 min
-
-  01:30--01:55          Student Profile                             25 min
-                        practical exercise    
-
-  01:55--02:00          Knowledge check and                          5 min
-                        lesson review         
-
-  **Total**                                                    **120 min**
-  ------------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
 # 10. Homework
 
 Create a PHP page named `my-profile.php`.
