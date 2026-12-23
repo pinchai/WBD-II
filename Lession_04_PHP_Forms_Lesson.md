@@ -20,17 +20,6 @@ By the end of this lesson, students will be able to:
 7. Build a student registration form with server-side validation.
 
 ## 2. Lesson Schedule
-
-| Time | Topic | Activity |
-|---|---|---|
-| 0–10 min | Introduction to PHP Forms | Explain the form submission process |
-| 10–30 min | GET and POST | Submit data using both methods |
-| 30–45 min | PHP Form Handling | Read submitted values |
-| 45–65 min | Required Fields | Check empty inputs |
-| 65–85 min | URL and Email Validation | Use PHP filter functions |
-| 85–105 min | Complete Form Processing | Combine form and validation logic |
-| 105–120 min | Practical Lab | Build a student registration form |
-
 ---
 
 ## 3. Introduction to HTML Forms and PHP
