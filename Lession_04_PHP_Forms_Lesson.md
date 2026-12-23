@@ -1,9 +1,4 @@
-# Session 5 – PHP Forms and Form Handling
-
-**Course:** PHP Web Development with MySQL Database  
-**Session:** 5 of 10  
-**Duration:** 2 Hours  
-**Level:** Beginner to Intermediate
+# Lesson 4 – PHP Forms and Form Handling
 
 ---
 
