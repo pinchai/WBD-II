@@ -1,10 +1,4 @@
-# Session 4 – PHP Object-Oriented Programming (OOP)
-
-**Course:** PHP Web Development with MySQL Database  
-**Session:** 4 of 10  
-**Duration:** 2 Hours  
-**Level:** Beginner to Intermediate
-
+# Lesson 5 – PHP Object-Oriented Programming (OOP)
 ---
 
 ## 1. Learning Objectives
@@ -20,17 +14,6 @@ By the end of this lesson, students will be able to:
 7. Build a simple `Student` class with properties and methods.
 
 ## 2. Lesson Schedule
-
-| Time | Topic | Activity |
-|---|---|---|
-| 0–10 min | Introduction to OOP | Discuss procedural vs. object-oriented programming |
-| 10–30 min | Classes and Objects | Create a class and instantiate objects |
-| 30–45 min | Properties and Methods | Add data and behavior to a class |
-| 45–60 min | Constructors | Initialize objects with `__construct()` |
-| 60–80 min | Access Modifiers | Compare `public`, `protected`, and `private` |
-| 80–100 min | Inheritance | Create and extend a parent class |
-| 100–120 min | Practical Lab | Build a `Student` class |
-
 ---
 
 ## 3. Introduction to OOP
