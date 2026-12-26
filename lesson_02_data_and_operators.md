@@ -2,12 +2,6 @@
 
 ## Strings, Numbers, Type Casting, Math, Constants and Operators
 
-**Course:** PHP Web Development with MySQL Database\
-**Session:** 2 of 10\
-**Duration:** 2 Hours\
-**Level:** Beginner\
-**Teaching approach:** 30% theory + 70% practical
-
 ------------------------------------------------------------------------
 
 ## 1. Lesson Overview
@@ -864,22 +858,6 @@ Answer these questions after completing the lesson.
 
 ------------------------------------------------------------------------
 
-# 9. Suggested 2-Hour Teaching Plan
-
-  Time           Teaching activity                               Duration
-  -------------- ------------------------------------------ -------------
-  00:00--00:10   Review Lesson 1 and introduce objectives          10 min
-  00:10--00:30   Strings and string functions                      20 min
-  00:30--00:45   Numbers and type casting                          15 min
-  00:45--01:00   Math functions and number formatting              15 min
-  01:00--01:10   Constants                                         10 min
-  01:10--01:35   PHP operators                                     25 min
-  01:35--01:55   Product Price Calculator practical                20 min
-  01:55--02:00   Knowledge check and review                         5 min
-  **Total**                                                   **120 min**
-
-------------------------------------------------------------------------
-
 # 10. Homework
 
 Create a PHP page named `invoice-calculator.php`.
@@ -897,32 +875,4 @@ Create a PHP page named `invoice-calculator.php`.
 9.  Use at least three PHP math or string functions.
 10. Format currency values to two decimal places.
 
-### Submission
-
-Submit:
-
--   `invoice-calculator.php`
--   Any CSS file used
--   A screenshot of the result in a browser
-
 ------------------------------------------------------------------------
-
-# 11. Lesson Completion Checklist
-
--   [ ] I can create and manipulate PHP strings.
--   [ ] I can use common string functions.
--   [ ] I understand integers and floats.
--   [ ] I can convert values using type casting.
--   [ ] I know that casting is not a replacement for validation.
--   [ ] I can use common PHP math functions.
--   [ ] I can format numbers for display.
--   [ ] I can define and use constants.
--   [ ] I understand common PHP operators.
--   [ ] I can build a Product Price Calculator.
-
-------------------------------------------------------------------------
-
-**Next lesson:** Lesson 3 --- PHP Control Structures, Functions and
-Arrays.
-
-**End of Lesson 2**
